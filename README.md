@@ -7,3 +7,7 @@ The first lesson, **The Brain**, introduces the main parts of the brain with lab
 **Live site:** https://docmillz91.github.io/Lessons-with-Mr.Max/
 
 Built with HTML, CSS, and JavaScript.
+
+## Image credits
+
+- Photo of a real human brain (intro section): [John A. Beal, PhD](https://commons.wikimedia.org/wiki/File:Human_brain_lateral_view.JPG), Dept. of Cellular Biology & Anatomy, LSU Health Sciences Center Shreveport, via Wikimedia Commons. Licensed [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/). Not modified.

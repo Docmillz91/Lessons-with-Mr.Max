@@ -18,7 +18,12 @@ img {
   height: auto;
 }
 
-.intro img { margin-top: 30px; }
+.intro img { margin-top: 30px; border-radius: 8px; }
+
+figure { margin: 0; }
+
+.credit { font-size: 13px; max-width: 520px; margin: 0 auto; }
+.credit a { color: #1c598a; }
 
 .caption {
   text-align: center;
